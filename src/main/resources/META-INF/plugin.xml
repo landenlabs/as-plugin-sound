@@ -1,7 +1,7 @@
-<idea-plugin>
+<idea-plugin url="https://github.com/landenlabs/as-plugin-sound">
     <id>com.landenlabs.build-sound</id>
     <name>All Build Sound Notifier</name>
-    <version>6.11.09</version>
+    <version>6.11.25</version>
     <vendor url="https://landenlabs.com">LanDen Labs - Dennis Lang</vendor>
 
     <description><![CDATA[
@@ -30,6 +30,7 @@
                 displayName="Build Sound"/>
         <postStartupActivity implementation="com.landenlabs.buildsound.BuildSoundStartupActivity"/>
         <notificationGroup id="Build Sound" displayType="BALLOON"/>
+        <errorHandler implementation="com.intellij.diagnostic.JetBrainsMarketplaceErrorReportSubmitter"/>
     </extensions>
 
     <actions>

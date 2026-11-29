@@ -24,6 +24,14 @@ class BuildSoundStartupActivity : ProjectActivity {
 
         val buildManager = ProjectSystemService.getInstance(project).getProjectSystem().getBuildManager()
         buildManager.addBuildListener(project, object : ProjectSystemBuildManager.BuildListener {
+            // Override every method explicitly. If any were left to the interface default,
+            // Kotlin would compile a call into BuildListener$DefaultImpls, a class that exists
+            // only in our compile-time stub (the real Android plugin uses JVM default methods),
+            // causing NoClassDefFoundError at runtime and a Plugin Verifier rejection.
+            override fun buildStarted(mode: ProjectSystemBuildManager.BuildMode) {}
+
+            override fun beforeBuildCompleted(result: ProjectSystemBuildManager.BuildResult) {}
+
             override fun buildCompleted(result: ProjectSystemBuildManager.BuildResult) {
                 val state = BuildSoundSettings.getInstance().state
                 if (!state.enabled) return

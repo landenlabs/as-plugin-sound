@@ -1,8 +1,8 @@
 <table border="0">
   <tr>
     <td>
-      <!-- VERSION -->v6.11.09<br>
-      <!-- DATE -->08-Nov-2026<br>
+      <!-- VERSION -->v6.11.25<br>
+      <!-- DATE -->29-Nov-2026<br>
       IntelliJ Platform Plugin (Kotlin)<br>
       <a href="https://github.com/landenlabs/as-plugin-sound">Repo</a>
     </td>

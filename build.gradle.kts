@@ -57,4 +57,12 @@ tasks {
     buildSearchableOptions {
         enabled = false
     }
+    // Same checks JetBrains Marketplace runs on upload. Override the IDE list with
+    // -PverifierIdes=IC-2024.1.7,AI-2025.1.1.13 (comma separated).
+    runPluginVerifier {
+        ideVersions.set(
+            (findProperty("verifierIdes") as String? ?: "IC-2024.1.7,IC-2025.2.4")
+                .split(",").map { it.trim() }.filter { it.isNotEmpty() }
+        )
+    }
 }
