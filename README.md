@@ -143,7 +143,7 @@ Windows), run from the repo root:
 ```
 
 This updates `VERSION`, `src/main/resources/META-INF/plugin.xml`'s
-`<version>`, and the `<!-- VERSION -->v6.07.22<!-- DATE -->26-Jul-2026`
+`<version>`, and the `<!-- VERSION -->v6.11.25<!-- DATE -->29-Nov-2026
 markers above, then commits, tags, and pushes.
 `build.gradle.kts`'s Gradle project `version` always reads `VERSION`
 directly, so it never needs a separate bump. Pushing the resulting `vX.Y.Z`
